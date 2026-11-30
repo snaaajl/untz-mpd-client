@@ -2,6 +2,10 @@
 
 Untz is a small C++ MPD client for the desktop, slim...very slim..that also displays gl Shaders (like the ones on Shadertoy) fullscreen on your desktop background! The dock shows the current track and the `retrocube.glsl` animation, with separate **Play** and **Pause** buttons. **Background** enables a live shader behind your windows; **‹** and **›** cycle through the loaded list. Play uses MPD's existing queue or resumes the paused track. Untz does not add tracks to the queue.
 
+![Untz’s desktop dock showing the RetroCube visualizer and MPD playback controls](docs/untz-screenshot.jpg)
+
+[Watch the Untz demo on YouTube](https://youtu.be/XXTnCmn5LBU)
+
 ## Build and run
 
 On Manjaro or Arch, the build needs a C++17 toolchain and these packages:

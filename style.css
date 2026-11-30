@@ -1,0 +1,20 @@
+/* Untz GTK 3 CSS. Restart Untz after editing. */
+
+#untz-window, #untz-backdrop { background: transparent; }
+#untz-panel {
+    background: transparent; color: #eff6f2;
+    padding: 9px;
+}
+#untz-panel label { text-shadow: 0 1px 3px #000; }
+#untz-brand { color: #82f4ba; font-weight: 800; letter-spacing: 2px; }
+#untz-state { color: #a3b8b4; font-size: 10px; font-weight: 600; }
+#untz-track { color: #f1f7f3; font-weight: 700; }
+#untz-shader { color: #b7ccc5; font-size: 16px; }
+#untz-panel button {
+    background: #1c2930; background-image: none; color: #eef7f0;
+    border: 1px solid #3c4c52; border-radius: 6px;
+    box-shadow: none; text-shadow: none; padding: 3px 8px;
+}
+#untz-panel button:hover { background: #304448; }
+#untz-panel button:checked { background: #14392e; color: #97ffbf; border-color: #4b936a; }
+#untz-panel button:disabled { color: #879692; }

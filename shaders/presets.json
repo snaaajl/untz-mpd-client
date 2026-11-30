@@ -1,0 +1,6 @@
+{
+  "presets": [
+    ["Afterhours", "afterhours.glsl", "audio"],
+    ["Signal Tide", "signal-tide.glsl", "audio"]
+  ]
+}
